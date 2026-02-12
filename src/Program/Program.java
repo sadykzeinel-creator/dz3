@@ -32,9 +32,9 @@ public class EmailService
 }
 
 
-// ====================
+
 // OCP (Open/Closed)
-// ====================
+
 
 public interface ISalaryCalculator
 {
@@ -81,9 +81,9 @@ public class SalaryService
 }
 
 
-// ====================
+
 // ISP (Interface Segregation)
-// ====================
+
 
 public interface IPrinter
 {
@@ -127,9 +127,9 @@ public class BasicPrinter : IPrinter
 }
 
 
-// ====================
+
 // DIP (Dependency Inversion)
-// ====================
+
 
 public interface IMessageSender
 {
@@ -168,9 +168,9 @@ public class NotificationService
 }
 
 
-// ====================
+
 // MAIN (TEST)
-// ====================
+
 
 class Program
 {
